@@ -662,9 +662,11 @@ var CONFIG = {
 
   /* ---------- CTA click tracking ---------- */
   d.addEventListener('click',function(e){
-    var a=e.target.closest('[data-cta]'); if(!a)return;
-    track('cta_click',{cta_id:a.dataset.cta,cta_text:a.textContent.trim().slice(0,60)});
-    if(a.dataset.interest){var s=d.getElementById('interest');s.value=a.dataset.interest;}
+    var a=e.target.closest('a,[data-cta]'); if(!a)return;
+    var href=a.getAttribute('href')||'', id=a.dataset.cta||'', txt=(a.textContent||'').trim().slice(0,60), page=location.pathname;
+    if(id)dataLayer.push({event:'cta_click',cta_id:id,cta_text:txt,page_path:page});
+    var type=/wa\.me|whatsapp\.com/i.test(href)?'whatsapp_click':/calendly\.com/i.test(href)?'calendly_click':/^mailto:/i.test(href)?'email_click':'';
+    if(type)dataLayer.push({event:type,cta_id:id||'unlabelled',cta_text:txt,page_path:page});
   });
 
   /* ---------- mobile menu + sticky CTA ---------- */
