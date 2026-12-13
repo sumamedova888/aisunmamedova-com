@@ -287,9 +287,6 @@ textarea{min-height:96px;resize:vertical}
 .contact-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:clamp(24px,4vw,48px);align-items:start;padding-bottom:clamp(64px,9vw,112px)}
 .form-card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3vw,36px);box-shadow:0 24px 60px -30px rgba(7,29,73,.25);min-height:420px}
 .form-card .placeholder{border:2px dashed var(--line);border-radius:14px;padding:32px;text-align:center;color:var(--muted);font-size:.95rem}
-/* gentle styling for the Zoho embed */
-.form-card input,.form-card select,.form-card textarea{font:inherit!important}
-.form-card iframe{width:100%;min-height:640px;border:0}
 .side{display:flex;flex-direction:column;gap:14px}
 .side .card{padding:22px}
 .side h3{font-size:1.1rem;margin-bottom:6px}
@@ -315,13 +312,13 @@ textarea{min-height:96px;resize:vertical}
     <a class="brand" href="/#top"><i></i>Aisun Mamedova</a>
     <nav class="nav" id="nav" aria-label="Main">
       <a href="/#services">What I do</a>
+      <a href="/#process">How I work</a>
       <a href="/#projects">Projects</a>
-      <a href="/#process">How it works</a>
       <a href="/#about">About</a>
       <a href="/#faq">FAQ</a>
-      <a href="/contact" aria-current="page">Contact</a>
+      <a href="/contact">Contact</a>
     </nav>
-    <a class="btn btn-primary" href="/contact" data-cta="header_contact">Get in touch</a>
+    <a class="btn btn-primary" href="https://calendly.com/aisunmamedova-info/30min" target="_blank" rel="noopener" data-cta="header_calendly">Schedule a call</a>
     <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
