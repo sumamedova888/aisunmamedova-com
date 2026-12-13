@@ -237,6 +237,8 @@ h3{font-family:var(--serif);font-weight:600;font-size:1.3rem;line-height:1.25;le
 .sec-cta{margin-top:clamp(28px,4vw,44px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;padding:20px 24px;border-radius:16px;background:var(--surface);border:1px solid var(--line)}
 .band.alt .sec-cta{background:var(--bg)}
 .sec-cta p{font-family:var(--serif);font-weight:600;font-size:1.15rem;color:var(--ink)}
+.text-link{font-weight:600;color:var(--ink-2);text-decoration:underline;text-underline-offset:3px}
+.text-link:hover{color:var(--electric)}
 /* mini checklist */
 .checklist-band{padding-block:clamp(56px,7vw,88px)}
 .mini-magnet{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:20px 40px;align-items:center;background:var(--ice);border-radius:20px;padding:clamp(22px,3vw,32px) clamp(22px,3.5vw,40px)}
@@ -341,7 +343,7 @@ textarea{min-height:96px;resize:vertical}
       <a href="#faq">FAQ</a>
       <a href="/contact">Contact</a>
     </nav>
-    <a class="btn btn-primary" href="/contact" data-cta="header_contact">Get in touch</a>
+    <a class="btn btn-primary" href="https://calendly.com/aisunmamedova-info/30min" target="_blank" rel="noopener" data-cta="header_calendly">Schedule a call</a>
     <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
@@ -358,9 +360,10 @@ textarea{min-height:96px;resize:vertical}
         <h1>Building intelligent <span class="mark">growth systems.</span></h1>
         <p class="lede">I help businesses grow through AI, automation, marketing technology and data-driven strategy: connected systems that turn attention into qualified leads, clear numbers and revenue.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="/contact" data-cta="hero_contact">Get in touch
+          <a class="btn btn-primary" href="https://calendly.com/aisunmamedova-info/30min" target="_blank" rel="noopener" data-cta="hero_calendly">Schedule a call
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <a class="btn btn-ghost" href="https://wa.me/995593520194" target="_blank" rel="noopener" data-cta="hero_whatsapp">WhatsApp me</a>
+          <a class="text-link" href="mailto:info@aisunmamedova.com" data-cta="hero_email">or email me</a>
         </div>
       </div>
       <div class="visual">
@@ -431,7 +434,7 @@ textarea{min-height:96px;resize:vertical}
     </div>
     <div class="sec-cta reveal">
       <p>Want to see what this could look like for your business?</p>
-      <a class="btn btn-primary" href="https://calendly.com/aisunmamedova-info/30min" target="_blank" rel="noopener" data-cta="approach_calendly">Book a short call
+      <a class="btn btn-primary" href="https://calendly.com/aisunmamedova-info/30min" target="_blank" rel="noopener" data-cta="approach_calendly">Schedule a call
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
   </div>
@@ -560,20 +563,18 @@ textarea{min-height:96px;resize:vertical}
       <div class="cta-copy">
         <span class="kicker">Let's talk</span>
         <h2>Have a growth challenge in mind?</h2>
-        <p class="lede">Tell me where your business is today and what you want to improve. Send a short message, or book a call if you'd rather talk it through.</p>
+        <p class="lede">Tell me where your business is today and what you want to improve. Schedule a short call, or send a quick message if that's easier.</p>
       </div>
       <div class="cta-options">
-        <a class="cta-opt primary" href="/contact" data-cta="final_contact">
-          <b>Send a message</b><span>A few quick details. I reply within 2 business days.</span>
+        <a class="cta-opt primary" href="https://calendly.com/aisunmamedova-info/30min" target="_blank" rel="noopener" data-cta="final_calendly">
+          <b>Schedule a call</b><span>30 minutes. Pick a time that suits you.</span>
           <i aria-hidden="true">&rarr;</i></a>
-        <a class="cta-opt" href="https://calendly.com/aisunmamedova-info/30min" target="_blank" rel="noopener" data-cta="final_calendly">
-          <b>Book a 30-minute call</b><span>Pick a time that suits you in my calendar.</span>
+        <a class="cta-opt" href="https://wa.me/995593520194" target="_blank" rel="noopener" data-cta="final_whatsapp">
+          <b>WhatsApp me</b><span>Quick question? Send a message.</span>
           <i aria-hidden="true">&rarr;</i></a>
-        <div class="contact-links">
-          <a href="mailto:info@aisunmamedova.com" data-cta="final_email">info@aisunmamedova.com</a>
-          <a href="https://wa.me/995593520194" target="_blank" rel="noopener" data-cta="final_whatsapp">WhatsApp</a>
-          <a href="https://www.linkedin.com/in/aysun-mamedova-162a51208" target="_blank" rel="noopener" data-cta="final_linkedin">LinkedIn</a>
-        </div>
+        <a class="cta-opt" href="mailto:info@aisunmamedova.com" data-cta="final_email">
+          <b>Email me</b><span>info@aisunmamedova.com</span>
+          <i aria-hidden="true">&rarr;</i></a>
       </div>
     </div>
   </div>
@@ -605,7 +606,7 @@ textarea{min-height:96px;resize:vertical}
   </div>
 </footer>
 
-<div class="mcta" id="mcta"><a class="btn btn-primary" href="/contact" data-cta="mobile_sticky_contact">Get in touch</a></div>
+<div class="mcta" id="mcta"><a class="btn btn-primary" href="https://calendly.com/aisunmamedova-info/30min" target="_blank" rel="noopener" data-cta="mobile_sticky_calendly">Schedule a call</a></div>
 
 <div class="cookie" id="cookie" role="dialog" aria-live="polite" aria-label="Cookie consent" hidden>
   <p>I use analytics cookies to see which pages help visitors. Nothing is shared for advertising. <a href="/privacy">Privacy policy</a></p>
