@@ -49,10 +49,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
      "url":"https://www.aisunmamedova.com/","founder":{"@id":"https://www.aisunmamedova.com/#person"},"areaServed":"Worldwide",
      "hasOfferCatalog":{"@type":"OfferCatalog","name":"Core services","itemListElement":[
        {"@type":"Offer","itemOffered":{"@type":"Service","name":"AI Strategy & Implementation"}},
-       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Marketing Automation"}},
-       {"@type":"Offer","itemOffered":{"@type":"Service","name":"CRM & Revenue Operations"}},
+       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Marketing Automation & CRM"}},
        {"@type":"Offer","itemOffered":{"@type":"Service","name":"Growth Marketing & Acquisition"}},
-       {"@type":"Offer","itemOffered":{"@type":"Service","name":"AI Workflows & Agents"}},
        {"@type":"Offer","itemOffered":{"@type":"Service","name":"Marketing Analytics & Intelligence"}}]}},
     {"@type":"WebSite","@id":"https://www.aisunmamedova.com/#website","url":"https://www.aisunmamedova.com/","name":"Aisun Mamedova","publisher":{"@id":"https://www.aisunmamedova.com/#person"}}
   ]
@@ -220,6 +218,22 @@ h3{font-family:var(--serif);font-weight:600;font-size:1.3rem;line-height:1.25;le
 @media (max-width:940px){.offers.six{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none}}
 @media (max-width:600px){.offers.six{grid-template-columns:minmax(0,1fr)}}
 
+.offers.four{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none}
+.offers.four .offer{padding:30px 28px}
+@media (max-width:760px){.offers.four{grid-template-columns:minmax(0,1fr)}}
+.cta-final{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.cta-copy{display:flex;flex-direction:column;gap:16px}
+.cta-options{display:flex;flex-direction:column;gap:12px}
+.cta-opt{position:relative;display:flex;flex-direction:column;gap:4px;padding:22px 60px 22px 24px;border-radius:16px;text-decoration:none;background:rgba(255,255,255,.06);border:1px solid rgba(217,232,245,.25);color:#fff;transition:transform .15s ease,background-color .15s ease,border-color .15s ease}
+.cta-opt b{font-family:var(--serif);font-size:1.25rem;font-weight:600}
+.cta-opt span{color:#B8C7E3;font-size:.94rem}
+.cta-opt i{position:absolute;right:22px;top:50%;transform:translateY(-50%);font-style:normal;font-size:1.4rem}
+.cta-opt:hover{transform:translateY(-2px);border-color:var(--lime)}
+.cta-opt.primary{background:var(--lime);border-color:var(--lime);color:var(--navy)}
+.cta-opt.primary span{color:var(--navy);opacity:.8}
+.cta-options .contact-links{margin-top:6px}
+@media (max-width:860px){.cta-final{grid-template-columns:minmax(0,1fr)}}
+
 /* mini checklist */
 .checklist-band{padding-block:clamp(56px,7vw,88px)}
 .mini-magnet{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:20px 40px;align-items:center;background:var(--ice);border-radius:20px;padding:clamp(22px,3vw,32px) clamp(22px,3.5vw,40px)}
@@ -318,8 +332,8 @@ textarea{min-height:96px;resize:vertical}
     <a class="brand" href="#top"><i></i>Aisun Mamedova</a>
     <nav class="nav" id="nav" aria-label="Main">
       <a href="#services">What I do</a>
+      <a href="#process">How I work</a>
       <a href="#projects">Projects</a>
-      <a href="#process">How it works</a>
       <a href="#about">About</a>
       <a href="#faq">FAQ</a>
       <a href="/contact">Contact</a>
@@ -343,7 +357,7 @@ textarea{min-height:96px;resize:vertical}
         <div class="actions">
           <a class="btn btn-primary" href="/contact" data-cta="hero_contact">Get in touch
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <a class="btn btn-ghost" href="https://wa.me/995593520194" target="_blank" rel="noopener" data-cta="hero_whatsapp">Message me on WhatsApp</a>
+          <a class="btn btn-ghost" href="https://calendly.com/aisunmamedova-info/30min" target="_blank" rel="noopener" data-cta="hero_calendly">Book a short call</a>
         </div>
       </div>
       <div class="visual">
@@ -359,8 +373,33 @@ textarea{min-height:96px;resize:vertical}
   </div>
 </section>
 
+<!-- ============ CORE SERVICES ============ -->
+<section class="band alt" id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Core services</span>
+      <h2>Four ways I build growth systems</h2>
+      <p>AI, automation, marketing technology and data, connected so every part of the business works toward the same growth goals.</p>
+    </div>
+    <div class="offers four">
+      <article class="offer reveal"><span class="num">01</span><h3>AI Strategy &amp; Implementation</h3><p class="who">Practical AI adoption across marketing and business operations.</p>
+        <ul class="ticks"><li>AI opportunity mapping and implementation roadmaps</li><li>AI tool selection and integration</li><li>AI assistants, agents and intelligent workflows</li><li>Team training and AI adoption guidelines</li></ul></article>
+      <article class="offer reveal"><span class="num">02</span><h3>Marketing Automation &amp; CRM</h3><p class="who">Connected systems that turn leads into customers without unnecessary manual work.</p>
+        <ul class="ticks"><li>CRM setup with HubSpot, GoHighLevel or Zoho</li><li>n8n, Make and Zapier automations</li><li>Email marketing and customer lifecycle journeys</li><li>Lead routing, pipeline management and sales workflows</li></ul></article>
+      <article class="offer reveal"><span class="num">03</span><h3>Growth Marketing &amp; Acquisition</h3><p class="who">Strategic marketing that turns attention into qualified leads and customers.</p>
+        <ul class="ticks"><li>Meta, Google and LinkedIn advertising</li><li>Marketing strategy and customer acquisition</li><li>Funnels, landing pages and conversion optimization</li><li>Content and social media strategy</li></ul></article>
+      <article class="offer reveal"><span class="num">04</span><h3>Marketing Analytics &amp; Intelligence</h3><p class="who">Clear data and insights that help businesses make smarter growth decisions.</p>
+        <ul class="ticks"><li>GA4, Google Tag Manager and conversion tracking</li><li>Marketing attribution and performance measurement</li><li>Looker Studio dashboards and reporting</li><li>Performance insights and actionable recommendations</li></ul></article>
+    </div>
+    <div class="markets reveal">
+      <span>Focused on</span>
+      <ul><li>Technology</li><li>SaaS</li><li>Startups</li><li>Real estate</li><li>Fintech</li><li>Digital businesses</li></ul>
+    </div>
+  </div>
+</section>
+
 <!-- ============ PROBLEM / APPROACH ============ -->
-<section class="band alt" id="approach">
+<section class="band" id="approach">
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="kicker">The approach</span>
@@ -390,53 +429,8 @@ textarea{min-height:96px;resize:vertical}
   </div>
 </section>
 
-<!-- ============ CORE SERVICES ============ -->
-<section class="band" id="services">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="kicker">Core services</span>
-      <h2>Six ways I build growth systems</h2>
-      <p>AI, automation, marketing technology and data, connected so every part of the business works toward the same growth goals.</p>
-    </div>
-    <div class="offers six">
-      <article class="offer reveal"><span class="num">01</span><h3>AI Strategy &amp; Implementation</h3><p class="who">Practical AI adoption across marketing and operations.</p>
-        <ul class="ticks"><li>AI opportunity mapping and roadmap</li><li>Tool selection and rollout</li><li>Team training and usage guidelines</li></ul></article>
-      <article class="offer reveal"><span class="num">02</span><h3>Marketing Automation</h3><p class="who">Workflows that run without manual chasing.</p>
-        <ul class="ticks"><li>n8n, Make and Zapier workflows</li><li>Email and lifecycle journeys</li><li>Lead routing and notifications</li></ul></article>
-      <article class="offer reveal"><span class="num">03</span><h3>CRM &amp; Revenue Operations</h3><p class="who">One clean pipeline from first click to closed deal.</p>
-        <ul class="ticks"><li>CRM setup in HubSpot, GoHighLevel or Zoho</li><li>Pipeline stages, lead scoring and handoffs</li><li>Sales and marketing alignment</li></ul></article>
-      <article class="offer reveal"><span class="num">04</span><h3>Growth Marketing &amp; Acquisition</h3><p class="who">Turning attention into qualified leads and customers.</p>
-        <ul class="ticks"><li>Meta, Google and LinkedIn Ads</li><li>Funnels and landing pages</li><li>Content and social media strategy</li></ul></article>
-      <article class="offer reveal"><span class="num">05</span><h3>AI Workflows &amp; Agents</h3><p class="who">AI assistants that take on repeat work.</p>
-        <ul class="ticks"><li>Content, research and reporting agents</li><li>Prompt systems and brand voice briefs</li><li>Human review built into every workflow</li></ul></article>
-      <article class="offer reveal"><span class="num">06</span><h3>Marketing Analytics &amp; Intelligence</h3><p class="who">Data that leads to decisions.</p>
-        <ul class="ticks"><li>GA4, Tag Manager and conversion tracking</li><li>Attribution and Looker Studio dashboards</li><li>Insight reports with clear next steps</li></ul></article>
-    </div>
-    <div class="markets reveal">
-      <span>Focused on</span>
-      <ul><li>Technology</li><li>SaaS</li><li>Startups</li><li>Real estate</li><li>Fintech</li><li>Digital businesses</li></ul>
-    </div>
-  </div>
-</section>
-
-<!-- ============ PROJECTS (short) ============ -->
-<section class="band alt" id="projects" style="padding-block:clamp(48px,6vw,80px)">
-  <div class="wrap">
-    <div class="sec-head reveal" style="margin-bottom:28px">
-      <span class="kicker">Projects</span>
-      <h2>Brands I've marketed</h2>
-    </div>
-    <!-- Edit or add cards freely: keep each to sector + one line -->
-    <ul class="projects">
-      <li class="reveal"><span>Current role</span><b>International university brands</b><p>Leading international marketing across multiple brands and markets.</p></li>
-      <li class="reveal"><span>Real estate</span><b>International investment projects</b><p>Paid ads, CRM, email and brand communications.</p></li>
-      <li class="reveal"><span>Tech &amp; SaaS</span><b>White-label software start-ups</b><p>Product marketing, campaigns and CRM operations.</p></li>
-    </ul>
-  </div>
-</section>
-
 <!-- ============ PROCESS ============ -->
-<section class="band" id="process">
+<section class="band alt" id="process">
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="kicker">How I work</span>
@@ -449,6 +443,22 @@ textarea{min-height:96px;resize:vertical}
       <div class="step reveal"><h3>Build &amp; run</h3><p>Launch campaigns, content and automations. AI speeds up production; every piece gets a human review.</p></div>
       <div class="step reveal"><h3>Measure &amp; improve</h3><p>Track what moves, report it clearly and refine the next cycle based on results.</p></div>
     </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS (short) ============ -->
+<section class="band" id="projects" style="padding-block:clamp(48px,6vw,80px)">
+  <div class="wrap">
+    <div class="sec-head reveal" style="margin-bottom:28px">
+      <span class="kicker">Projects</span>
+      <h2>Brands I've marketed</h2>
+    </div>
+    <!-- Edit or add cards freely: keep each to sector + one line -->
+    <ul class="projects">
+      <li class="reveal"><span>Current role</span><b>International university brands</b><p>Leading international marketing across multiple brands and markets.</p></li>
+      <li class="reveal"><span>Real estate</span><b>International investment projects</b><p>Paid ads, CRM, email and brand communications.</p></li>
+      <li class="reveal"><span>Tech &amp; SaaS</span><b>White-label software start-ups</b><p>Product marketing, campaigns and CRM operations.</p></li>
+    </ul>
   </div>
 </section>
 
@@ -497,110 +507,6 @@ textarea{min-height:96px;resize:vertical}
   </div>
 </section>
 
-<!-- ============ BOOK / QUALIFY ============ -->
-<section class="band book" id="book">
-  <div class="wrap book-grid">
-    <div class="book-side reveal">
-      <span class="kicker">Book a consultation</span>
-      <h2>Let's see if we're a fit.</h2>
-      <p class="lede">Two minutes of questions so the call is useful from the first minute. If it's a fit, you'll pick a time straight away.</p>
-      <div class="contact-links">
-        <a href="mailto:info@aisunmamedova.com" data-cta="contact_email">info@aisunmamedova.com</a>
-        <a href="https://wa.me/995593520194" target="_blank" rel="noopener" data-cta="contact_whatsapp">WhatsApp</a>
-        <a href="https://www.linkedin.com/in/aysun-mamedova-162a51208" target="_blank" rel="noopener" data-cta="contact_linkedin">LinkedIn</a>
-      </div>
-    </div>
-
-    <div class="qual reveal" id="qual">
-      <div id="qual-step">
-        <div class="qual-head"><h3>Tell me about your business</h3><span class="note">~2 minutes</span></div>
-        <form id="qual-form" novalidate>
-          <input type="text" name="company_site" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <label>Name<input type="text" name="name" autocomplete="name" required></label>
-          <label>Work email<input type="email" name="email" autocomplete="email" required></label>
-          <label>Company<input type="text" name="company" autocomplete="organization" required></label>
-          <label>Website or main social <span class="opt">(optional)</span><input type="text" name="website" placeholder="yourcompany.com"></label>
-          <label>Business type
-            <select name="business_type" required>
-              <option value="">Choose one</option>
-              <option>Owner-led small business</option>
-              <option>Mid-size company</option>
-              <option>Tech / SaaS</option>
-              <option>Startup</option>
-              <option>Fintech</option>
-              <option>Real estate</option>
-              <option>Agency</option>
-              <option>Other</option>
-            </select></label>
-          <label>Your role
-            <select name="role" required>
-              <option value="">Choose one</option>
-              <option value="owner">Founder / owner</option>
-              <option value="marketing_lead">Head of marketing / manager</option>
-              <option value="team">Team member</option>
-              <option value="other">Other</option>
-            </select></label>
-          <label>I'm interested in
-            <select name="interest" id="interest" required>
-              <option value="">Choose one</option>
-              <option>AI Strategy &amp; Implementation</option>
-              <option>Marketing Automation</option>
-              <option>CRM &amp; Revenue Operations</option>
-              <option>Growth Marketing &amp; Acquisition</option>
-              <option>AI Workflows &amp; Agents</option>
-              <option>Marketing Analytics &amp; Intelligence</option>
-              <option>Not sure yet</option>
-            </select></label>
-          <label>Monthly marketing budget
-            <select name="budget" required>
-              <option value="">Choose a range</option>
-              <option value="lt1k">Under $1,000</option>
-              <option value="1to2_5k">$1,000–2,500</option>
-              <option value="2_5to5k">$2,500–5,000</option>
-              <option value="gt5k">$5,000+</option>
-            </select></label>
-          <label>When do you want to start?
-            <select name="timeline" required>
-              <option value="">Choose one</option>
-              <option value="30d">Within 30 days</option>
-              <option value="60d">Within 60 days</option>
-              <option value="later">In 3+ months</option>
-              <option value="exploring">Just exploring</option>
-            </select></label>
-          <label>New leads per month today
-            <select name="monthly_leads">
-              <option value="">Choose one</option>
-              <option>0–10</option><option>11–50</option><option>51–200</option><option>200+</option><option>Not sure</option>
-            </select></label>
-          <label class="full">What's the main thing you want to fix? <span class="opt">(optional)</span><textarea name="message"></textarea></label>
-          <label class="consent full"><input type="checkbox" name="consent" required>I agree to be contacted about my enquiry. See the <a href="/privacy">privacy policy</a>.</label>
-          <div class="full actions">
-            <button class="btn btn-primary" type="submit">Continue</button>
-            <p class="form-msg" role="status" aria-live="polite"></p>
-          </div>
-        </form>
-      </div>
-
-      <div id="qual-yes" class="result" hidden>
-        <span class="kicker">Looks like a good fit</span>
-        <h3>Pick a time that works for you.</h3>
-        <p class="note">Your details are already filled in. You'll get a confirmation and a short agenda by email.</p>
-        <div id="cal-slot"></div>
-      </div>
-
-      <div id="qual-later" class="result" hidden>
-        <span class="kicker">Thank you</span>
-        <h3>Got it. I'll reply within 1 business day.</h3>
-        <p style="color:var(--ink-2)">I'll send a few suggestions based on your answers. If you'd rather talk now, message me on WhatsApp.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://wa.me/995593520194" target="_blank" rel="noopener" data-cta="later_whatsapp">Message on WhatsApp</a>
-          <a class="btn btn-ghost" href="#" id="book-anyway" data-cta="later_book_anyway">Book a call anyway</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ============ FREE CHECKLIST ============ -->
 <section id="checklist" class="checklist-band">
   <div class="wrap">
@@ -623,7 +529,7 @@ textarea{min-height:96px;resize:vertical}
 </section>
 
 <!-- ============ FAQ ============ -->
-<section class="band" id="faq">
+<section class="band alt" id="faq">
   <div class="wrap">
     <div class="sec-head reveal"><span class="kicker">FAQ</span><h2>Questions clients ask first</h2></div>
     <div class="faq reveal">
@@ -631,6 +537,32 @@ textarea{min-height:96px;resize:vertical}
       <details><summary>Which tools do you work with?</summary><p>HubSpot, GoHighLevel and Zoho for CRM; n8n, Make and Zapier for automation; GA4, Tag Manager and Looker Studio for analytics; Meta, Google and LinkedIn for ads; and ChatGPT, Claude and Gemini for AI workflows. I recommend tools based on what your business already uses.</p></details>
       <details><summary>How does a project start?</summary><p>With a short conversation about your goals, current setup and where growth is getting stuck. From there I suggest a clear scope, so you know exactly what will be built and what results to track.</p></details>
       <details><summary>How soon will I see results?</summary><p>Automations and tracking usually show value within weeks. Acquisition and content results build over a few months, so every project tracks early signals alongside leads and revenue.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="band book" id="book">
+  <div class="wrap">
+    <div class="cta-final reveal">
+      <div class="cta-copy">
+        <span class="kicker">Let's talk</span>
+        <h2>Have a growth challenge in mind?</h2>
+        <p class="lede">Tell me where your business is today and what you want to improve. Send a short message, or book a call if you'd rather talk it through.</p>
+      </div>
+      <div class="cta-options">
+        <a class="cta-opt primary" href="/contact" data-cta="final_contact">
+          <b>Send a message</b><span>A few quick details. I reply within 2 business days.</span>
+          <i aria-hidden="true">&rarr;</i></a>
+        <a class="cta-opt" href="https://calendly.com/aisunmamedova-info/30min" target="_blank" rel="noopener" data-cta="final_calendly">
+          <b>Book a 30-minute call</b><span>Pick a time that suits you in my calendar.</span>
+          <i aria-hidden="true">&rarr;</i></a>
+        <div class="contact-links">
+          <a href="mailto:info@aisunmamedova.com" data-cta="final_email">info@aisunmamedova.com</a>
+          <a href="https://wa.me/995593520194" target="_blank" rel="noopener" data-cta="final_whatsapp">WhatsApp</a>
+          <a href="https://www.linkedin.com/in/aysun-mamedova-162a51208" target="_blank" rel="noopener" data-cta="final_linkedin">LinkedIn</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -675,12 +607,10 @@ textarea{min-height:96px;resize:vertical}
 /* ===================== CONFIG: edit these only ===================== */
 var CONFIG = {
   GA4_ID: "",                 // leave empty: GA4 now runs through Google Tag Manager (GTM-MQBZWVX2)
-  LEAD_WEBHOOK: "",           // n8n / Make / Zapier / HubSpot webhook for the qualification form
   MAGNET_WEBHOOK: "",         // webhook for checklist sign-ups (n8n / Make / MailerLite / Kit)
   CHECKLIST_FILE: "/AI-Marketing-System-Checklist.docx", // upload this file next to index.html
   CALENDLY_URL: "https://calendly.com/aisunmamedova-info/30min",
-  TIKTOK_URL: "",             // e.g. "https://www.tiktok.com/@aisunmamedova" (link shows when filled)
-  QUALIFY_THRESHOLD: 3        // score at or above this sees the calendar right away
+  TIKTOK_URL: ""              // e.g. "https://www.tiktok.com/@aisunmamedova" (link shows when filled)
 };
 /* =================================================================== */
 
@@ -779,45 +709,6 @@ var CONFIG = {
     send(CONFIG.MAGNET_WEBHOOK,payload).catch(function(err){console.warn('[lead] webhook failed',err);}).then(deliver);
   });
 
-  /* ---------- qualification + booking ---------- */
-  function score(o){
-    var s=0;
-    if(o.budget==='1to2_5k')s+=1; if(o.budget==='2_5to5k'||o.budget==='gt5k')s+=2;
-    if(o.timeline==='30d'||o.timeline==='60d')s+=1;
-    if(o.role==='owner'||o.role==='marketing_lead')s+=1;
-    if(o.business_type&&o.business_type!=='Other'&&o.business_type!=='Agency')s+=1;
-    return s; // max 5: fit, need/budget, authority, timing
-  }
-  function showCalendar(o){
-    var u=new URL(CONFIG.CALENDLY_URL);
-    u.searchParams.set('hide_gdpr_banner','1');
-    if(o.name)u.searchParams.set('name',o.name); if(o.email)u.searchParams.set('email',o.email);
-    var ft=attribution().first_touch; ['utm_source','utm_medium','utm_campaign'].forEach(function(k){if(ft[k])u.searchParams.set(k,ft[k]);});
-    if(o.company)u.searchParams.set('a1',o.company+' · '+(o.interest||''));
-    var slot=d.getElementById('cal-slot');
-    slot.innerHTML='<iframe title="Book a 30-minute consultation" loading="lazy" src="'+u.toString()+'"></iframe><p class="note" style="margin-top:8px">Calendar not loading? <a href="'+u.toString()+'" target="_blank" rel="noopener">Open it in a new tab</a>.</p>';
-    d.getElementById('qual-step').hidden=true; d.getElementById('qual-later').hidden=true; d.getElementById('qual-yes').hidden=false;
-    track('booking_view',{interest:o.interest||''});
-  }
-  /* Calendly tells the page when a meeting is booked */
-  addEventListener('message',function(e){if(e.origin.indexOf('calendly.com')>-1&&e.data&&e.data.event==='calendly.event_scheduled'){track('book_appointment',{source:'calendly'});}});
-
-  var qf=d.getElementById('qual-form'), lastLead={};
-  qf.addEventListener('submit',function(e){
-    e.preventDefault(); var msg=qf.querySelector('.form-msg'); if(!validate(qf,msg))return;
-    var o=data(qf); if(o.company_site)return; delete o.company_site;
-    if(o.platforms&&!Array.isArray(o.platforms))o.platforms=[o.platforms];
-    var s=score(o), tier=s>=CONFIG.QUALIFY_THRESHOLD?'qualified':'nurture';
-    var payload=Object.assign({type:'consultation_request',lead_score:s,lead_tier:tier,page:location.href,submitted_at:new Date().toISOString()},o,attribution());
-    lastLead=o; msg.className='form-msg'; msg.textContent='Sending…';
-    send(CONFIG.LEAD_WEBHOOK,payload).catch(function(err){console.warn('[lead] webhook failed',err);}).then(function(){
-      track('generate_lead',{lead_type:'consultation',lead_tier:tier,lead_score:s,interest:o.interest});
-      if(tier==='qualified')showCalendar(o);
-      else{d.getElementById('qual-step').hidden=true;d.getElementById('qual-later').hidden=false;}
-      d.getElementById('qual').scrollIntoView({behavior:'smooth',block:'start'});
-    });
-  });
-  d.getElementById('book-anyway').addEventListener('click',function(e){e.preventDefault();showCalendar(lastLead);});
 })();
 </script>
 </body>
