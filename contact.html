@@ -286,9 +286,6 @@ textarea{min-height:96px;resize:vertical}
 .contact-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:clamp(24px,4vw,48px);align-items:start;padding-bottom:clamp(64px,9vw,112px)}
 .form-card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3vw,36px);box-shadow:0 24px 60px -30px rgba(7,29,73,.25);min-height:420px}
 .form-card .placeholder{border:2px dashed var(--line);border-radius:14px;padding:32px;text-align:center;color:var(--muted);font-size:.95rem}
-/* gentle styling for the Zoho embed */
-.form-card input,.form-card select,.form-card textarea{font:inherit!important}
-.form-card iframe{width:100%;min-height:640px;border:0}
 .side{display:flex;flex-direction:column;gap:14px}
 .side .card{padding:22px}
 .side h3{font-size:1.1rem;margin-bottom:6px}
@@ -302,30 +299,16 @@ textarea{min-height:96px;resize:vertical}
 .ty .wrap{display:flex;flex-direction:column;align-items:center;gap:18px;max-width:640px}
 .ty .check{width:64px;height:64px;border-radius:50%;background:var(--electric);display:grid;place-items:center;box-shadow:0 0 0 8px rgba(31,79,255,.12)}
 
-/* ---- Zoho form: brand styling (overrides Zoho defaults) ---- */
-.form-card #crmWebToEntityForm.zcwf_lblLeft{max-width:none!important;padding:0!important;background:transparent!important;color:var(--ink)!important;font-family:var(--sans)}
-.form-card #crmWebToEntityForm .zcwf_row{margin:0 0 16px}
-.form-card #crmWebToEntityForm .zcwf_col_lab,.form-card #crmWebToEntityForm .zcwf_col_fld{float:none!important;width:100%!important;margin:0!important;padding:0!important}
-.form-card #crmWebToEntityForm .zcwf_col_lab{font-family:var(--sans)!important;font-size:.9rem!important;font-weight:600;margin-bottom:6px!important;min-height:0}
-.form-card #crmWebToEntityForm .zcwf_col_lab label{display:inline;font-size:inherit;font-weight:inherit}
-.form-card #crmWebToEntityForm .zcwf_col_lab span{color:var(--electric)!important}
-.form-card #crmWebToEntityForm .zcwf_col_fld input[type=text],.form-card #crmWebToEntityForm .zcwf_col_fld textarea{float:none!important;width:100%!important;font:inherit;font-size:1rem;color:var(--ink);background:#fff;border:1.5px solid var(--line)!important;border-radius:10px!important;padding:.8em .95em}
-.form-card #crmWebToEntityForm .zcwf_col_fld input[type=text]:focus,.form-card #crmWebToEntityForm .zcwf_col_fld textarea:focus{outline:none;border-color:var(--electric)!important;box-shadow:0 0 0 4px rgba(31,79,255,.15)}
-.form-card #crmWebToEntityForm .zcwf_col_help{float:none;margin:4px 0 0;max-width:none;color:#B42318}
-.form-card #crmWebToEntityForm .zcwf_row:last-of-type .zcwf_col_lab{display:none}
-.form-card #crmWebToEntityForm .formsubmit.zcwf_button{max-width:none;font:600 1rem/1 var(--sans);padding:.95em 1.6em;border:0;border-radius:999px;background:var(--electric)!important;color:#fff!important;box-shadow:0 8px 22px rgba(31,79,255,.25);cursor:pointer;transition:transform .15s ease,background-color .15s ease}
-.form-card #crmWebToEntityForm .formsubmit.zcwf_button:hover{background:#1640DB!important;transform:translateY(-1px)}
-.form-card #crmWebToEntityForm input[type=reset]{display:none}
-@media (min-width:640px){
-  .form-card #webform1007309000000566503{display:grid;grid-template-columns:1fr 1fr;column-gap:16px}
-  .form-card #webform1007309000000566503>.zcwf_row:has(textarea),.form-card #webform1007309000000566503>.zcwf_row:has(#formsubmit){grid-column:1/-1}
-}
-.form-card #webform1007309000000566503>span.wfaWebformConfigAnchor{display:none}
-.form-card #crmWebToEntityForm textarea{min-height:140px;font-family:var(--sans)!important}
-.form-card #crmWebToEntityForm .formsubmit.zcwf_button{width:100%}
-.form-card .form-intro{margin-bottom:22px}
-.form-card .form-intro h2{font-size:1.5rem}
-.form-card .form-intro p{color:var(--ink-2);font-size:.95rem;margin-top:6px}
+.contact-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding-bottom:clamp(64px,9vw,112px);max-width:1000px;margin-inline:auto}
+.opt{position:relative;display:flex;flex-direction:column;gap:8px;padding:28px 26px 56px;border-radius:20px;background:var(--surface);border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease}
+.opt:hover{transform:translateY(-3px);border-color:var(--electric);box-shadow:0 20px 40px -24px rgba(31,79,255,.45)}
+.opt b{font-family:var(--serif);font-size:1.35rem;font-weight:600}
+.opt p{color:var(--ink-2);font-size:.96rem}
+.opt i{position:absolute;left:26px;bottom:22px;font-style:normal;font-size:1.3rem;color:var(--electric)}
+.opt.primary{background:var(--navy);border-color:var(--navy);color:#fff}
+.opt.primary p{color:#B8C7E3}.opt.primary i{color:var(--lime)}
+.opt .tag{align-self:flex-start;font-size:.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;background:var(--lime);color:var(--navy);padding:.35em .75em;border-radius:999px}
+@media (max-width:820px){.contact-options{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -339,13 +322,13 @@ textarea{min-height:96px;resize:vertical}
     <a class="brand" href="/#top"><i></i>Aisun Mamedova</a>
     <nav class="nav" id="nav" aria-label="Main">
       <a href="/#services">What I do</a>
+      <a href="/#process">How I work</a>
       <a href="/#projects">Projects</a>
-      <a href="/#process">How it works</a>
       <a href="/#about">About</a>
       <a href="/#faq">FAQ</a>
       <a href="/contact" aria-current="page">Contact</a>
     </nav>
-    <a class="btn btn-primary" href="/contact" data-cta="header_contact">Get in touch</a>
+    <a class="btn btn-primary" href="https://calendly.com/aisunmamedova-info/30min" target="_blank" rel="noopener" data-cta="header_calendly">Schedule a call</a>
     <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
@@ -357,312 +340,18 @@ textarea{min-height:96px;resize:vertical}
   <div class="wrap">
     <span class="kicker">Contact</span>
     <h1>Let's talk about <span class="mark">growth systems.</span></h1>
-    <p class="lede">Tell me a little about your business and what you're working on. I read every message personally and reply within 2 business days.</p>
+    <p class="lede">The quickest way to start is a short call. Pick whatever is easiest for you. I reply to messages within 2 business days.</p>
   </div>
 </section>
 
 <section>
-  <div class="wrap contact-grid">
-    <div class="form-card" id="zoho-form">
-      <div class="form-intro"><h2>Send a message</h2><p>Fields marked * are required.</p></div>
-      <!-- ============ ZOHO CRM WEB FORM (RFI Form) ============
-           To update: Zoho CRM > Setup > Web Forms > RFI Form > Publish > Source Code,
-           then replace everything between these two comments. -->
-<div id = 'crmWebToEntityForm' class = 'zcwf_lblLeft crmWebToEntityForm' style = 'background-color: white;color: black;max-width: 600px;'>
-			<form id = 'webform1007309000000566503' action = 'https://crm.zoho.eu/crm/WebToContactForm' name = WebToContacts1007309000000566503 method = 'POST' data-wf-submit = 'checkMandatory1007309000000566503' accept-charset = 'UTF-8'>
-				<input type = 'text' style = 'display:none;' name = 'xnQsjsdp' value = '6bd712ec728adbeec7914c4c703edc23a262d5e1f25eba149926f26763d4ed6d'>
-				</input>
-				<input type = 'hidden' name = 'zc_gad' id = 'zc_gad' value = ''>
-				</input>
-				<input type = 'text' style = 'display:none;' name = 'xmIwtLD' value = '4c06e6eb71b378cc60da6a561d5e8e0c72856c830e08ccdb92b7b53a21c06bbe2dcd00c048c1bce1cdb1c5422189c9a8'>
-				</input>
-				<input type = 'text' style = 'display:none;' name = 'actionType' value = 'Q29udGFjdHM='>
-				</input>
-				<input type = 'text' style = 'display:none;' name = 'returnURL' value = 'https://www.aisunmamedova.com/thank-you'>
-				</input>
-				<!-- Do not remove this code. -->
-				<style>
-					html,body{
-						margin: 0px;
-					}
-					.formsubmit.zcwf_button{
-						color: white !important;
-						background: transparent linear-gradient(0deg, #0279FF 0%, #00A3F3 100%);
-					}
-					#crmWebToEntityForm.zcwf_lblLeft{
-						width: 100%;
-						padding: 25px;
-						margin: 0 auto;
-						box-sizing: border-box;
-					}
-					#crmWebToEntityForm.zcwf_lblLeft *{
-						box-sizing: border-box;
-					}
-					#crmWebToEntityForm{
-						text-align: left;
-					}
-					#crmWebToEntityForm *{
-						direction: ltr;
-					}
-					.zcwf_lblLeft .zcwf_title{
-						word-wrap: break-word;
-						padding: 0px 6px 10px;
-						font-weight: bold }
-					.zcwf_lblLeft.cpT_primaryBtn:hover{
-						background: linear-gradient(#02acff 0,#006be4 100%)no-repeat padding-box !important;
-						box-shadow: 0 -2px 0 0  #0159b9 inset !important;
-						border: 0 !important;
-						color:  #fff !important;
-						outline: 0 !important;
-					}
-					.zcwf_lblLeft .zcwf_col_fld input[ type  = text], input[ type  = password], .zcwf_lblLeft .zcwf_col_fld textarea{
-						width: 60%;
-						border: 1px solid  #c0c6cc !important;
-						resize: vertical;
-						border-radius: 2px;
-						float: left;
-					}
-					.zcwf_lblLeft .zcwf_col_lab{
-						width: 30%;
-						word-break: break-word;
-						padding: 0px 6px 0px;
-						margin-right: 10px;
-						margin-top: 5px;
-						float: left;
-						min-height: 1px;
-					}
-					.zcwf_lblLeft .zcwf_col_fld{
-						float: left;
-						width: 68%;
-						padding: 0px 6px 0px;
-						position: relative;
-						margin-top: 5px;
-					}
-					.zcwf_lblLeft .zcwf_privacy{
-						padding: 6px;
-					}
-					.zcwf_lblLeft .wfrm_fld_dpNn{
-						display: none;
-					}
-					.dIB{
-						display: inline-block;
-					}
-					.zcwf_lblLeft .zcwf_col_fld_slt{
-						width: 60%;
-						border: 1px solid  #ccc;
-						background:  #fff;
-						border-radius: 4px;
-						font-size: 12px;
-						float: left;
-						resize: vertical;
-						padding: 2px 5px;
-					}
-					.zcwf_lblLeft .zcwf_row:after, .zcwf_lblLeft .zcwf_col_fld:after{
-						content: '';
-						display: table;
-						clear: both;
-					}
-					.zcwf_lblLeft .zcwf_col_help{
-						float: left;
-						margin-left: 7px;
-						font-size: 12px;
-						max-width: 35%;
-						word-break: break-word;
-					}
-					.zcwf_lblLeft .zcwf_help_icon{
-						cursor: pointer;
-						width: 16px;
-						height: 16px;
-						display: inline-block;
-						background:  #fff;
-						border: 1px solid  #c0c6cc;
-						color:  #c1c1c1;
-						text-align: center;
-						font-size: 11px;
-						line-height: 16px;
-						font-weight: bold;
-						border-radius: 50%;
-					}
-					.zcwf_lblLeft .zcwf_row{
-						margin: 15px 0px;
-					}
-					.zcwf_lblLeft .formsubmit{
-						margin-right: 5px;
-						cursor: pointer;
-						color:  #313949;
-						font-size: 12px;
-					}
-					.zcwf_lblLeft .zcwf_privacy_txt{
-						width: 90%;
-						color: rgb(0, 0, 0);
-						font-size: 12px;
-						font-family: Arial;
-						display: inline-block;
-						vertical-align: top;
-						color:  #313949;
-						padding-top: 2px;
-						margin-left: 6px;
-					}
-					.zcwf_lblLeft .zcwf_button{
-						font-size: 12px;
-						color:  #313949;
-						border: 1px solid  #c0c6cc;
-						padding: 3px 9px;
-						border-radius: 4px;
-						cursor: pointer;
-						max-width: 120px;
-						overflow: hidden;
-						text-overflow: ellipsis;
-						white-space: nowrap;
-					}
-					.zcwf_lblLeft .zcwf_tooltip_over{
-						position: relative;
-					}
-					.zcwf_lblLeft .zcwf_tooltip_ctn{
-						position: absolute;
-						background:  #dedede;
-						padding: 3px 6px;
-						top: 3px;
-						border-radius: 4px;
-						word-break: break-word;
-						min-width: 100px;
-						max-width: 150px;
-						color:  #313949;
-						z-index: 100;
-					}
-					.zcwf_lblLeft .zcwf_ckbox{
-						float: left;
-					}
-					.zcwf_lblLeft .zcwf_file{
-						width: 55%;
-						box-sizing: border-box;
-						float: left;
-					}
-					.cBoth:after{
-						content: '';
-						display: block;
-						clear: both;
-					}
-					@media all and  (max-width: 600px){
-						.zcwf_lblLeft .zcwf_col_lab, .zcwf_lblLeft .zcwf_col_fld{
-							width: auto;
-							float: none !important;
-						}
-						.zcwf_lblLeft .zcwf_col_help{
-							width: 40%;
-						}
-					}
-				</style>
-				<div class = 'zcwf_row'>
-					<div class = 'zcwf_col_lab' style = 'font-size:12px; font-family: Arial;'>
-						<label for = 'First_Name'>First Name
-							<span style = 'color:red;'>*</span>
-						</label>
-					</div>
-					<div class = 'zcwf_col_fld'>
-						<input type = 'text' id = 'First_Name' autocomplete = 'given-name' aria-required = 'true' aria-label = 'First Name' name = 'First Name' aria-valuemax = '40' maxlength = '40'>
-						</input>
-						<div class = 'zcwf_col_help'>
-						</div>
-					</div>
-				</div>
-				<div class = 'zcwf_row'>
-					<div class = 'zcwf_col_lab' style = 'font-size:12px; font-family: Arial;'>
-						<label for = 'Last_Name'>Last Name
-							<span style = 'color:red;'>*</span>
-						</label>
-					</div>
-					<div class = 'zcwf_col_fld'>
-						<input type = 'text' id = 'Last_Name' autocomplete = 'family-name' aria-required = 'true' aria-label = 'Last Name' name = 'Last Name' aria-valuemax = '80' maxlength = '80'>
-						</input>
-						<div class = 'zcwf_col_help'>
-						</div>
-					</div>
-				</div>
-				<div class = 'zcwf_row'>
-					<div class = 'zcwf_col_lab' style = 'font-size:12px; font-family: Arial;'>
-						<label for = 'Email'>Email
-							<span style = 'color:red;'>*</span>
-						</label>
-					</div>
-					<div class = 'zcwf_col_fld'>
-						<input type = 'text' ftype = 'email' autocomplete = 'email' inputmode = 'email' id = 'Email' aria-required = 'true' aria-label = 'Email' name = 'Email' aria-valuemax = '100' crmlabel = '' maxlength = '100'>
-						</input>
-						<div class = 'zcwf_col_help'>
-						</div>
-					</div>
-				</div>
-				<div class = 'zcwf_row'>
-					<div class = 'zcwf_col_lab' style = 'font-size:12px; font-family: Arial;'>
-						<label for = 'Phone'>Phone
-							<span style = 'color:red;'>*</span>
-						</label>
-					</div>
-					<div class = 'zcwf_col_fld'>
-						<input type = 'text' id = 'Phone' autocomplete = 'tel' inputmode = 'tel' aria-required = 'true' aria-label = 'Phone' name = 'Phone' aria-valuemax = '50' maxlength = '50'>
-						</input>
-						<div class = 'zcwf_col_help'>
-						</div>
-					</div>
-				</div>
-				<div class = 'zcwf_row'>
-					<div class = 'zcwf_col_lab' style = 'font-size:12px; font-family: Arial;'>
-						<label for = 'Description'>Message</label>
-					</div>
-					<div class = 'zcwf_col_fld'>
-						<textarea placeholder = 'What are you working on, and what would you like to improve?' style = 'font-family: Arial, sans-serif;' aria-multiline = 'true' id = 'Description' aria-required = 'false' aria-label = 'Description' name = 'Description'></textarea>
-						<div class = 'zcwf_col_help'>
-						</div>
-					</div>
-				</div>
-				<input type = 'text' type = 'hidden' style = 'display: none;' name = 'aG9uZXlwb3Q' value = ''/>
-				<div class = 'zcwf_row'>
-					<div class = 'zcwf_col_lab'>
-					</div>
-					<div class = 'zcwf_col_fld'>
-						<input type = 'submit' id = 'formsubmit' role = 'button' class = 'formsubmit zcwf_button' value = 'Send message' aria-label = 'Send message' title = 'Send message'>
-							<input type = 'reset' class = 'zcwf_button' role = 'button' name = 'reset' value = 'Reset' aria-label = 'Reset' title = 'Reset'>
-							</div>
-						</div>
-						<span id = 'wfConfig1007309000000566503' class = 'wfaWebformConfigAnchor' data-wf-config = '{&#34;formId&#34;:&#34;1007309000000566503&#34;,&#34;actiononsubmit&#34;:0,&#34;msgs&#34;:{&#34;validEmail&#34;:&#34;Please enter a valid email address.&#34;,&#34;cannotEmpty&#34;:&#34;cannot be empty.&#34;,&#34;fileUpload&#34;:&#34;Please select a file to upload.&#34;,&#34;cannotNone&#34;:&#34;cannot be none.&#34;},&#34;mndFields&#34;:[{&#34;name&#34;:&#34;First Name&#34;,&#34;label&#34;:&#34;First Name&#34;},{&#34;name&#34;:&#34;Last Name&#34;,&#34;label&#34;:&#34;Last Name&#34;},{&#34;name&#34;:&#34;Email&#34;,&#34;label&#34;:&#34;Email&#34;},{&#34;name&#34;:&#34;Phone&#34;,&#34;label&#34;:&#34;Phone&#34;}],&#34;isReCaptchaEnabled&#34;:false,&#34;isNumberFieldUsed&#34;:false,&#34;isCheckboxPresent&#34;:false,&#34;isPrivacyTool&#34;:false,&#34;isInvFieldUsed&#34;:true,&#34;isDateFieldUsed&#34;:false,&#34;type&#34;:0,&#34;bindCaptchaFocusListener&#34;:false,&#34;isCookieConsentFlowEnabled&#34;:true,&#34;isCaptcha&#34;:false,&#34;isfileUp&#34;:false,&#34;isWebformsActionEnabled&#34;:true,&#34;htmlFormName&#34;:&#34;WebToContacts1007309000000566503&#34;,&#34;picklistPresent&#34;:false,&#34;isZLiveDeskTracking&#34;:false}' data-ajax-replace-pending = 'true'>
-						</span>
-						<script src = 'https://crm.zoho.eu/crm/javascript/webform-runtime.js'>
-					</script>
-					<!-- Do not remove this --- Analytics Tracking code starts -->
-					<script id = 'wf_anal' src = 'https://crm.zohopublic.eu/crm/WebFormAnalyticsServeServlet?rid=e036e0cd7699120c4369c2ab4b59b47927f2c32912f0485c5bdfdbd48402c54bc45bdbb631dfb78218ff20b4db601378gid25b8a6a0a67fc8e55417b247612dc3791c8e239f8d3ddc6c2876ea37080ab3bdgid58be1360f3efcc1d0ea52a4903c5fae5e9c64b35953ad13cc624f6e4b3f84724gid462eeccbbf8f7931e8de22cbb7f9d7c8a1b733865afa572fb478963878aecd8a&tw=877b07409a18af7b740d42e825906085ae82128f2ec86dcdfe458b06ed569d34&version=v2'>
-				</script>
-				<!-- Do not remove this --- Analytics Tracking code ends. -->
-			</form>
-		</div>
-      <!-- ============ END OF ZOHO FORM ============ -->
-    </div>
-
-    <aside class="side">
-      <div class="card">
-        <h3>Prefer email?</h3>
-        <p>Write to me directly and include a short note about your goals.</p>
-        <a class="link" href="mailto:info@aisunmamedova.com" data-cta="contact_email">info@aisunmamedova.com</a>
-      </div>
-      <div class="card">
-        <h3>Prefer to talk?</h3>
-        <p>Book a 30-minute call at a time that suits you.</p>
-        <a class="link" href="https://calendly.com/aisunmamedova-info/30min" target="_blank" rel="noopener" data-cta="contact_calendly">Book a call</a>
-      </div>
-      <div class="card">
-        <h3>Quick question?</h3>
-        <p>Send a message on WhatsApp.</p>
-        <a class="link" href="https://wa.me/995593520194" target="_blank" rel="noopener" data-cta="contact_whatsapp">Message on WhatsApp</a>
-      </div>
-      <div class="card">
-        <h3>Good to include</h3>
-        <ul>
-          <li>Your website or main social profile</li>
-          <li>What you want to improve</li>
-          <li>Tools you already use</li>
-          <li>Your timeline</li>
-        </ul>
-      </div>
-    </aside>
+  <div class="wrap contact-options">
+    <a class="opt primary" href="https://calendly.com/aisunmamedova-info/30min" target="_blank" rel="noopener" data-cta="contact_calendly">
+      <span class="tag">Recommended</span><b>Schedule a call</b><p>A 30-minute video call. Pick a time that suits you.</p><i aria-hidden="true">&rarr;</i></a>
+    <a class="opt" href="https://wa.me/995593520194" target="_blank" rel="noopener" data-cta="contact_whatsapp">
+      <b>WhatsApp me</b><p>Quick question about your setup? Send a message.</p><i aria-hidden="true">&rarr;</i></a>
+    <a class="opt" href="mailto:info@aisunmamedova.com" data-cta="contact_email">
+      <b>Email me</b><p>info@aisunmamedova.com</p><i aria-hidden="true">&rarr;</i></a>
   </div>
 </section>
 </main>
