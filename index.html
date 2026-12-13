@@ -2,6 +2,21 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- Consent defaults: must load before Google Tag Manager -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {analytics_storage:'denied', ad_storage:'denied', ad_user_data:'denied', ad_personalization:'denied', wait_for_update:500});
+  try { if (localStorage.getItem('consent_analytics') === 'yes') gtag('consent', 'update', {analytics_storage:'granted'}); } catch(e) {}
+  gtag('js', new Date());
+</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TBWTKW59');</script>
+<!-- End Google Tag Manager -->
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Aisun Mamedova | AI-Powered Growth Marketing Manager</title>
 <meta name="description" content="Aisun Mamedova, AI-Powered Growth Marketing Manager. Building intelligent growth systems through AI, automation, marketing technology and data-driven strategy.">
@@ -293,6 +308,9 @@ textarea{min-height:96px;resize:vertical}
 </style>
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TBWTKW59" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
@@ -304,8 +322,9 @@ textarea{min-height:96px;resize:vertical}
       <a href="#process">How it works</a>
       <a href="#about">About</a>
       <a href="#faq">FAQ</a>
+      <a href="/contact">Contact</a>
     </nav>
-    <a class="btn btn-primary" href="mailto:info@aisunmamedova.com" data-cta="header_book">Email me</a>
+    <a class="btn btn-primary" href="/contact" data-cta="header_contact">Get in touch</a>
     <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
@@ -322,7 +341,7 @@ textarea{min-height:96px;resize:vertical}
         <h1>Building intelligent <span class="mark">growth systems.</span></h1>
         <p class="lede">I help businesses grow through AI, automation, marketing technology and data-driven strategy: connected systems that turn attention into qualified leads, clear numbers and revenue.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="mailto:info@aisunmamedova.com" data-cta="hero_book">Email me
+          <a class="btn btn-primary" href="/contact" data-cta="hero_contact">Get in touch
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <a class="btn btn-ghost" href="https://wa.me/995593520194" target="_blank" rel="noopener" data-cta="hero_whatsapp">Message me on WhatsApp</a>
         </div>
@@ -625,7 +644,7 @@ textarea{min-height:96px;resize:vertical}
         <p>AI-Powered Growth Marketing Manager: AI, automation, marketing technology and data-driven growth. Based in Tbilisi, Georgia, working with clients worldwide.</p>
       </div>
       <nav aria-label="Footer">
-        <a href="#services">What I do</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#checklist">Free checklist</a><a href="#book">Book a call</a>
+        <a href="#services">What I do</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#checklist">Free checklist</a><a href="/contact">Contact</a>
         <a href="https://www.linkedin.com/in/aysun-mamedova-162a51208" target="_blank" rel="noopener me">LinkedIn</a>
         <a href="https://www.instagram.com/aisunmamedovaa" target="_blank" rel="noopener me">Instagram</a>
         <a href="" id="tiktok-link" target="_blank" rel="noopener me" hidden>TikTok</a>
@@ -642,7 +661,7 @@ textarea{min-height:96px;resize:vertical}
   </div>
 </footer>
 
-<div class="mcta" id="mcta"><a class="btn btn-primary" href="mailto:info@aisunmamedova.com" data-cta="mobile_sticky_book">Email me</a></div>
+<div class="mcta" id="mcta"><a class="btn btn-primary" href="/contact" data-cta="mobile_sticky_contact">Get in touch</a></div>
 
 <div class="cookie" id="cookie" role="dialog" aria-live="polite" aria-label="Cookie consent" hidden>
   <p>I use analytics cookies to see which pages help visitors. Nothing is shared for advertising. <a href="/privacy">Privacy policy</a></p>
@@ -655,10 +674,10 @@ textarea{min-height:96px;resize:vertical}
 <script>
 /* ===================== CONFIG: edit these only ===================== */
 var CONFIG = {
-  GA4_ID: "",                 // e.g. "G-XXXXXXX". Loads only after cookie consent.
-  LEAD_WEBHOOK: "",
-  MAGNET_WEBHOOK: "",
-  CHECKLIST_FILE: "/AI-Marketing-System-Checklist.docx", // upload this file next to index.html         // webhook for checklist sign-ups (n8n / Make / MailerLite / Kit)           // n8n / Make / Zapier / HubSpot webhook for the qualification form
+  GA4_ID: "",                 // leave empty: GA4 now runs through Google Tag Manager (GTM-TBWTKW59)
+  LEAD_WEBHOOK: "",           // n8n / Make / Zapier / HubSpot webhook for the qualification form
+  MAGNET_WEBHOOK: "",         // webhook for checklist sign-ups (n8n / Make / MailerLite / Kit)
+  CHECKLIST_FILE: "/AI-Marketing-System-Checklist.docx", // upload this file next to index.html
   CALENDLY_URL: "https://calendly.com/aisunmamedova-info/30min",
   TIKTOK_URL: "",             // e.g. "https://www.tiktok.com/@aisunmamedova" (link shows when filled)
   QUALIFY_THRESHOLD: 3        // score at or above this sees the calendar right away
@@ -678,7 +697,6 @@ var CONFIG = {
   /* ---------- analytics: dataLayer + consent mode ---------- */
   w.dataLayer=w.dataLayer||[];
   function gtag(){dataLayer.push(arguments);}
-  gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
   function track(event,params){var p=params||{};p.event=event;dataLayer.push(p);}
   function loadGA(){
     if(!CONFIG.GA4_ID||w.__ga)return; w.__ga=true;
@@ -687,9 +705,9 @@ var CONFIG = {
     gtag('js',new Date());gtag('config',CONFIG.GA4_ID);
   }
   var cookie=d.getElementById('cookie'), consent=get('consent_analytics');
-  if(consent==='yes')loadGA(); else if(consent!=='no'&&CONFIG.GA4_ID)cookie.hidden=false;
-  d.getElementById('cookie-yes').onclick=function(){set('consent_analytics','yes');cookie.hidden=true;loadGA();};
-  d.getElementById('cookie-no').onclick=function(){set('consent_analytics','no');cookie.hidden=true;};
+  if(consent==='yes')loadGA(); else if(consent!=='no')cookie.hidden=false;
+  d.getElementById('cookie-yes').onclick=function(){set('consent_analytics','yes');cookie.hidden=true;gtag('consent','update',{analytics_storage:'granted'});dataLayer.push({event:'consent_granted'});loadGA();};
+  d.getElementById('cookie-no').onclick=function(){set('consent_analytics','no');gtag('consent','update',{analytics_storage:'denied'});cookie.hidden=true;};
   d.getElementById('cookie-settings').onclick=function(){cookie.hidden=false;};
 
   /* ---------- attribution: first + last touch UTM ---------- */
