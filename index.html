@@ -192,6 +192,14 @@ h3{font-family:var(--head);font-weight:700;font-size:1.3rem;line-height:1.25;let
 @media (max-width:940px){.work{grid-template-columns:minmax(0,1fr)}.work-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.shot{height:auto;min-height:200px}.also{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:640px){.work-card{display:flex}}
 
+.case{margin-top:20px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px 36px;align-items:center;background:var(--ice);border-radius:20px;padding:clamp(22px,3vw,32px);text-decoration:none;color:var(--ink);transition:transform .18s ease}
+.case:hover{transform:translateY(-3px)}
+.case-n b{display:block;font:800 clamp(2.2rem,4vw,3rem)/1 var(--head);letter-spacing:-.04em;color:var(--electric)}
+.case-n span{font-size:.92rem;color:var(--ink-2)}
+.case-t{display:flex;flex-direction:column;gap:4px}.case-t .type{font-size:.86rem;font-weight:600;color:var(--electric)}.case-t p{color:var(--ink-2);font-size:.98rem}
+.case .go{font-weight:600;color:var(--electric);display:flex;align-items:center;gap:.4em}
+@media (max-width:760px){.case{grid-template-columns:minmax(0,1fr)}}
+
 /* about details */
 .more{margin-top:6px;border-top:1px solid var(--line)}
 .more summary{cursor:pointer;font-weight:600;padding:14px 0;color:var(--electric)}
@@ -387,9 +395,14 @@ h3{font-family:var(--head);font-weight:700;font-size:1.3rem;line-height:1.25;let
       </a>
       <a class="work-card reveal" href="/lead-reply-agent.html" data-cta="work_lead_agent">
         <div class="shot" aria-hidden="true"><div class="msg">How much would a wardrobe cost?</div><div class="msg me">Hi Nino, our team will check it for you.</div><div class="ok">Approve</div></div>
-        <div class="work-body"><span class="type">AI agent</span><h3>Lead Reply Agent</h3><p>Watch AI sort a customer message and draft the reply. A person approves it. Demo for Mamedov Furniture.</p><span class="go">Watch it work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="work-body"><span class="type">AI agent</span><h3>Lead Reply Agent</h3><p>Watch AI sort a customer message and draft the reply. A person approves it.</p><span class="go">Watch it work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </a>
     </div>
+    <a class="case reveal" href="/case-study-mamedov-furniture.html" data-cta="work_case_study">
+      <div class="case-n"><b>8 of 50</b><span>inquiries got no answer</span></div>
+      <div class="case-t"><span class="type">Case study in progress</span><h3>Fixing lost inquiries at Mamedov Furniture</h3><p>My family’s custom furniture business. See the real starting numbers and what I’m doing about them.</p></div>
+      <span class="go">Read it <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </a>
     <!-- Other experience: keep each to sector + one line -->
     <div class="also reveal"><b>Also</b><p><b>International real estate projects</b>Paid ads, CRM, email and brand communications.</p><p><b>White-label software start-ups</b>Product marketing, campaigns and CRM operations.</p></div>
     <div class="sec-cta reveal">
@@ -532,7 +545,7 @@ h3{font-family:var(--head);font-weight:700;font-size:1.3rem;line-height:1.25;let
         <p>AI Marketing &amp; Growth Consultant. Based in Tbilisi, Georgia, working with clients worldwide.</p>
       </div>
       <nav aria-label="Footer">
-        <a href="/marketing-check.html">AI Marketing Check</a><a href="/lost-lead-calculator.html">Lost Lead Calculator</a><a href="/lead-reply-agent.html">Lead Reply Agent</a><a href="/#about">About</a><a href="/contact">Contact</a>
+        <a href="/marketing-check.html">AI Marketing Check</a><a href="/lost-lead-calculator.html">Lost Lead Calculator</a><a href="/lead-reply-agent.html">Lead Reply Agent</a><a href="/case-study-mamedov-furniture.html">Case study</a><a href="/#about">About</a><a href="/contact">Contact</a>
         <a href="https://www.linkedin.com/in/aysun-mamedova-162a51208" target="_blank" rel="noopener me">LinkedIn</a>
         <a href="https://www.instagram.com/aisunmamedovaa" target="_blank" rel="noopener me">Instagram</a>
         <a href="" id="tiktok-link" target="_blank" rel="noopener me" hidden>TikTok</a>
